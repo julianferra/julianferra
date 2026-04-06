@@ -1,6 +1,7 @@
 ## Hi there 👋
 
-**Estudiante de ingenieria electronica** - UTN Haedo
+**Estudiante de ingenieria electronica** - *UTN Haedo*
+**negrita, *cursiva
 <!--
 **julianferra/julianferra** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
